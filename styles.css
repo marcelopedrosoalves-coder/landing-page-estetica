@@ -1,0 +1,61 @@
+:root {
+    --gold: #c5a059;
+    --dark: #1a1a1a;
+    --gray: #333;
+    --light: #f4f4f4;
+    --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Montserrat', sans-serif; color: var(--gray); scroll-behavior: smooth; }
+.container { max-width: 1140px; margin: auto; padding: 0 20px; }
+.py-10 { padding: 80px 0; }
+.text-center { text-align: center; margin-bottom: 40px; }
+.text-white { color: var(--white); }
+.bg-dark { background-color: var(--dark); }
+
+/* Header */
+.header { background: var(--white); padding: 15px 0; border-bottom: 2px solid var(--gold); position: sticky; top:0; z-index: 1000; }
+.nav-flex { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-family: 'Playfair Display', serif; font-size: 2.2rem; font-weight: bold; letter-spacing: 1px; }
+.logo span { color: var(--gold); }
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-links a { text-decoration: none; color: #222; font-weight: 700; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.5px; }
+
+/* Hero */
+.hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=1200'); background-size: cover; background-position: center; padding: 120px 0; color: var(--white); text-align: center; }
+.hero h1 { font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 20px; }
+.hero h1 strong { color: var(--gold); }
+.hero p { font-size: 1.2rem; margin-bottom: 30px; max-width: 700px; margin-inline: auto; }
+
+/* Buttons */
+.btn-main { background: var(--gold); color: white; padding: 18px 35px; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 1.1rem; display: inline-block; transition: 0.3s; }
+.btn-main:hover { background: #b08d4a; transform: translateY(-3px); }
+.btn-small { background: var(--dark); color: white; padding: 10px 20px; text-decoration: none; border-radius: 4px; font-size: 0.8rem; }
+
+/* Services Grid */
+.grid-services { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.s-card { background: var(--white); border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05); text-align: center; transition: 0.3s; }
+.s-card img { width: 100%; height: 250px; object-fit: cover; }
+.s-card h3 { margin: 20px 0 10px; color: var(--gold); }
+.s-card p { padding: 0 20px 20px; font-size: 0.9rem; }
+
+/* FAQ */
+.accordion { max-width: 800px; margin: auto; }
+.faq-item { border-bottom: 1px solid #ddd; }
+.faq-toggle { width: 100%; padding: 20px; background: none; border: none; text-align: left; font-size: 1.1rem; font-weight: bold; cursor: pointer; display: flex; justify-content: space-between; }
+.faq-panel { padding: 0 20px 20px; display: none; color: #666; }
+
+/* Footer */
+.footer { background: #f9f9f9; }
+.grid-footer { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; }
+
+/* WhatsApp */
+.wa-fixed { position: fixed; bottom: 25px; right: 25px; background: #25d366; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 25px rgba(0,0,0,0.3); z-index: 9999; }
+.wa-fixed img { width: 35px; }
+
+/* Mobile First */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+    .nav-links { display: none; }
+}
